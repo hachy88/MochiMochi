@@ -3,4 +3,6 @@
 
 キュートアグレッションの解消にどうぞ
 
-https://hachy88.github.io/mochimochi/
+https://hachy88.github.io/mochimochi/index.html
+
+https://hachy88.github.io/mochimochi/mochi.html
